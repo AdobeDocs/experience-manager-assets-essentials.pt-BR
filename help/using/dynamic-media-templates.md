@@ -15,7 +15,7 @@ role_v2:
     internal-label: User
 source-git-commit: b4d4525733ecb7beeec9babd93b479a89760e820
 workflow-type: tm+mt
-source-wordcount: '3016'
+source-wordcount: '3017'
 ht-degree: 99%
 ---
 # Modelos do Dynamic Media{#dynamic-media-templates}
