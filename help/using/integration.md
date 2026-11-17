@@ -18,11 +18,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: f026b389ce582ece5d2ca8745d291b1ae50d657e
 workflow-type: tm+mt
-source-wordcount: 491
+source-wordcount: '491'
 ht-degree: 100%
-
 ---
-
 # Integração com outras soluções da Adobe {#integrations}
 
 O [!DNL Adobe Experience Manager Assets Essentials] integra-se bem com as soluções compatíveis da Adobe e fornece uma experiência incorporada nas interfaces desses aplicativos. Ele permite que os usuários usem a funcionalidade dos ativos básicos de dentro do aplicativo ou interface nativa, sem precisar que saiam dos seus aplicativos usuais.
